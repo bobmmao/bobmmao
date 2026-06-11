@@ -12,6 +12,7 @@ Building practical AI workflows for research, operations, and automation.
 
 ## Public Work
 
+- [`agent-workflow-skills`](https://github.com/bobmmao/agent-workflow-skills): Open-source agent workflow skills and governance templates.
 - [`multilingual-translation`](https://github.com/bobmmao/multilingual-translation): Python scripts for DOCX translation with glossary support.
 - [`bobmmao`](https://github.com/bobmmao/bobmmao): Public GitHub profile and skill map.
 
