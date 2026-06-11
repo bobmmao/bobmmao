@@ -1,49 +1,20 @@
 # Bob
 
-Building AI workflows for market research, sales operations, and content systems.
+Building practical AI workflows for research, operations, and automation.
 
-## Focus
+## Current Focus
 
 - Market research and stock-screening workflows
-- Browser-driven automation and operator tooling
-- Sales, lead-qualification, and outreach support
-- Content and community operating systems
+- Browser-driven automation and operator tools
+- Sales, lead-qualification, and outreach systems
+- Content and community operating playbooks
+- Document translation and terminology workflows
 
-## Skill Map
+## Public Work
 
-### Finance and research
-- `stock-analysis`
-- `market-environment-analysis`
-- `us-stock-radar`
-- `summarize`
-- `github`
+- [`multilingual-translation`](https://github.com/bobmmao/multilingual-translation): Python scripts for DOCX translation with glossary support.
+- [`bobmmao`](https://github.com/bobmmao/bobmmao): Public GitHub profile and skill map.
 
-### Sales and growth
-- `apple_mail_sales`
-- `scrapling-lead-search`
-- `lead_handoff`
-- `company_brain`
-- `copywriting`
-- `social-content`
-- `community-marketing`
+## Working Style
 
-### Browser and platform tooling
-- `agent-browser`
-- `browser-use-2-0-0-local`
-- `use-my-browser`
-- `find-skills`
-- `skill-vetter`
-
-### System capabilities
-- `imagegen`
-- `openai-docs`
-- `plugin-creator`
-- `skill-creator`
-- `skill-installer`
-- `memory-triage`
-- `memory-dream`
-
-## Notes
-
-- Most active work happens around skill-based agent workflows.
-- Public profile content stays high-level; operational details remain local.
+I build small, direct tools around real workflows: automate the repeated parts, keep human review where judgment matters, and document the setup so it can be reused.
